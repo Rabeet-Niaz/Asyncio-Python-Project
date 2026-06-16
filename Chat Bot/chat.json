@@ -1,0 +1,50 @@
+[
+    {
+        "role": "User",
+        "msg": "h"
+    },
+    {
+        "role": "AI",
+        "msg": "Hello! How can I help you today?"
+    },
+    {
+        "role": "User",
+        "msg": "choose a color."
+    },
+    {
+        "role": "AI",
+        "msg": "Red."
+    },
+    {
+        "role": "User",
+        "msg": "what color did ai prviously choosed"
+    },
+    {
+        "role": "AI",
+        "msg": "You previously asked me to choose a color, and I chose **Red**."
+    },
+    {
+        "role": "User",
+        "msg": "Hi, i like red color"
+    },
+    {
+        "role": "AI",
+        "msg": "That's awesome! Red is a great, vibrant, and energetic color. It looks like we have that in common since I chose Red earlier too! \ud83d\ude0a \n\nWhat is your favorite thing that is red?"
+    },
+    {
+        "role": "User",
+        "msg": "Can you tell me which color do i like"
+    },
+    {
+        "role": "AI",
+        "msg": "You mentioned just a moment ago that you like **red**! \u2764\ufe0f"
+    },
+    {
+        "role": "User",
+        "msg": "hi"
+    },
+    {
+        "role": "AI",
+        "msg": "Hi there! \ud83d\ude0a How are you doing today? What's on your mind?"
+    }
+]

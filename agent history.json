@@ -1,0 +1,58 @@
+[
+    {
+        "role": "User",
+        "msg": "hey"
+    },
+    {
+        "role": "AI",
+        "msg": "Hi! May I know your name?"
+    },
+    {
+        "role": "User",
+        "msg": "ra"
+    },
+    {
+        "role": "AI",
+        "msg": "hey ra! I am Jarvis"
+    },
+    {
+        "role": "User",
+        "msg": "hellow"
+    },
+    {
+        "role": "AI",
+        "msg": "Please start conversation using hi"
+    },
+    {
+        "role": "User",
+        "msg": "hello"
+    },
+    {
+        "role": "AI",
+        "msg": "Hi! May I know your name?"
+    },
+    {
+        "role": "User",
+        "msg": "ah"
+    },
+    {
+        "role": "AI",
+        "msg": "hey ah! I am Jarvis"
+    },
+    {
+        "role": "User",
+        "msg": "hi"
+    },
+    {
+        "role": "AI",
+        "msg": "Hi! May I know your name?"
+    },
+    {
+        "role": "User",
+        "msg": "ghatak"
+    },
+    {
+        "role": "AI",
+        "msg": "hey ghatak! I am Jarvis"
+    }
+]
